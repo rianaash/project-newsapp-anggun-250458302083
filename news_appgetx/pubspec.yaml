@@ -1,0 +1,30 @@
+name: news_appgetx
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  google: ^0.0.1
+  fontsource: ^0.4.0
+  intl: ^0.20.2
+  get: ^4.7.3
+  google_fonts: ^4.0.4
+  url_launcher: ^6.3.2
+  cached_network_image: ^3.3.1
+
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
